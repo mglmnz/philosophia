@@ -1,0 +1,20 @@
+{
+  "name": "philosophia",
+  "description": "A skill pack for structured philosophical inquiry using Claude Code",
+  "owner": {
+    "name": "mglmnz",
+    "email": "mglmnz@users.noreply.github.com"
+  },
+  "plugins": [
+    {
+      "name": "philosophia",
+      "description": "Five chainable skills for philosophical inquiry: deep investigation, Socratic dialogue, argument mapping, structured writing, and knowledge persistence",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "mglmnz",
+        "email": "mglmnz@users.noreply.github.com"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "philosophia",
+  "description": "Five chainable skills for philosophical inquiry: deep investigation, Socratic dialogue, argument mapping, structured writing, and knowledge persistence",
+  "version": "0.1.0",
+  "author": {
+    "name": "mglmnz",
+    "email": "mglmnz@users.noreply.github.com"
+  },
+  "homepage": "https://github.com/mglmnz/philosophia",
+  "repository": "https://github.com/mglmnz/philosophia",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "philosophy",
+    "research",
+    "dialectics",
+    "argument-mapping",
+    "socratic-dialogue",
+    "epistemology"
+  ]
+}
